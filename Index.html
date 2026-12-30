@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Barbaariye Institute of Technology and Training Academy</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* HEADER */
+
+header {
+    background: #12345a;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    font-size: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* SECTIONS */
+
+section {
+    display: none;
+    padding: 45px 8%;
+    min-height: 75vh;
+}
+
+section.active {
+    display: block;
+}
+
+h1 {
+    color: #12345a;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+button {
+    background: #1266b3;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #084477;
+}
+
+/* HOME PAGE */
+
+.hero {
+    background: linear-gradient(120deg, #12345a, #1685c7);
+    color: white;
+    padding: 90px 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 36px;
+}
+
+.hero h2 {
+    color: #ffcc00;
+}
+
+.hero p {
+    margin: 15px 0;
+}
+
+/* FORM DESIGN */
+
+.form-box {
+    background: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px #ddd;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+label {
+    font-weight: bold;
+}
+
+/* COURSE CARDS */
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.course-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.course-card h3 {
+    color: #1266b3;
+    margin-bottom: 10px;
+}
+
+/* DASHBOARD */
+
+.dashboard-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #12345a;
+    color: white;
+}
+
+/* FOOTER */
+
+footer {
+    background: #12345a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+@media(max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    section {
+        padding: 30px 5%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <h2>BITTA</h2>
+
+    <nav>
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('register')">Register</a>
+        <a onclick="showPage('login')">Login</a>
+        <a onclick="showPage('courses')">Courses</a>
+        <a onclick="showPage('enrollment')">Enrollment</a>
+        <a onclick="showPage('dashboard')">Dashboard</a>
+    </nav>
+
+</header>
+
+
+<!-- 1. HOME PAGE -->
+
+<section id="home" class="active">
+
+    <div class="hero">
+
+        <h1>Barbaariye Institute</h1>
+
+        <h2>Technology and Training Academy</h2>
+
+        <p>
+            Welcome to Barbaariye Institute of Technology
+            and Training Academy.
+        </p>
+
+        <p>
+            Empowering students through quality education,
+            technology and professional training.
+        </p>
+
+        <button onclick="showPage('register')">
+            Register Now
+        </button>
+
+        <button onclick="showPage('courses')">
+            Explore Courses
+        </button>
+
+    </div>
+
+    <br><br>
+
+    <h2>Our Services</h2>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h3>Student Registration</h3>
+            <p>Create your student account online.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Course Selection</h3>
+            <p>Explore available academic courses.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Online Enrollment</h3>
+            <p>Register for your preferred courses.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Student Dashboard</h3>
+            <p>Manage your registration information.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 2. STUDENT REGISTRATION -->
+
+<section id="register">
+
+    <h1>Student Registration</h1>
+
+    <div class="form-box">
+
+        <form id="registerForm">
+
+            <label>Full Name</label>
+            <input type="text" id="name" required>
+
+            <label>Student ID</label>
+            <input type="text" id="studentId" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" required>
+
+            <label>Gender</label>
+
+            <select id="gender" required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <label>Department</label>
+
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Business Administration</option>
+                <option>Accounting</option>
+            </select>
+
+            <label>Password</label>
+            <input type="password" id="password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword" required>
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- 3. LOGIN PAGE -->
+
+<section id="login">
+
+    <h1>Student Login</h1>
+
+    <div class="form-box">
+
+        <form id="loginForm">
+
+            <label>Email or Student ID</label>
+            <input type="text" id="loginId" required>
+
+            <label>Password</label>
+            <input type="password" id="loginPassword" required>
+
+            <button type="submit">Login</button>
+
+            <p>
+                Don't have an account?
+                <a href="#" onclick="showPage('register')">
+                    Register here
+                </a>
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- 4. AVAILABLE COURSES -->
+
+<section id="courses">
+
+    <h1>Available Courses</h1>
+
+    <p>
+        Explore the academic and professional courses
+        offered by Barbaariye Institute.
+    </p>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h3>Python Programming</h3>
+            <p>Course ID: C001</p>
+            <p>Duration: 3 Months</p>
+            <p>Instructor: Ahmed</p>
+            <button onclick="selectCourse('Python Programming')">
+                Register Course
+            </button>
+        </div>
+
+        <div class="course-card">
+            <h3>Web Development</h3>
+            <p>Course ID: C002</p>
+            <p>Duration: 4 Months</p>
+            <p>Instructor: Mohamed</p>
+            <button onclick="selectCourse('Web Development')">
+                Register Course
+            </button>
+        </div>
+
+        <div class="course-card">
+            <h3>Database Systems</h3>
+            <p>Course ID: C003</p>
+            <p>Duration: 3 Months</p>
+            <p>Instructor: Hassan</p>
+            <button onclick="selectCourse('Database Systems')">
+                Register Course
+            </button>
+        </div>
+
+        <div class="course-card">
+            <h3>Java Programming</h3>
+            <p>Course ID: C004</p>
+            <p>Duration: 4 Months</p>
+            <p>Instructor: Ali</p>
+            <button onclick="selectCourse('Java Programming')">
+                Register Course
+            </button>
+        </div>
+
+        <div class="course-card">
+            <h3>Computer Networking</h3>
+            <p>Course ID: C005</p>
+            <p>Duration: 3 Months</p>
+            <p>Instructor: Omar</p>
+            <button onclick="selectCourse('Computer Networking')">
+                Register Course
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 5. COURSE ENROLLMENT -->
+
+<section id="enrollment">
+
+    <h1>Course Enrollment</h1>
+
+    <div class="form-box">
+
+        <form id="enrollmentForm">
+
+            <label>Student Name</label>
+            <input type="text" id="enrollName" required>
+
+            <label>Student ID</label>
+            <input type="text" id="enrollId" required>
+
+            <label>Select Course</label>
+
+            <select id="course" required>
+                <option value="">Choose Course</option>
+                <option>Python Programming</option>
+                <option>Web Development</option>
+                <option>Database Systems</option>
+                <option>Java Programming</option>
+                <option>Computer Networking</option>
+            </select>
+
+            <label>Select Semester</label>
+
+            <select id="semester" required>
+                <option value="">Choose Semester</option>
+                <option>Semester One</option>
+                <option>Semester Two</option>
+            </select>
+
+            <button type="submit">Submit Enrollment</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- 6. STUDENT DASHBOARD -->
+
+<section id="dashboard">
+
+    <h1>Student Dashboard</h1>
+
+    <div class="dashboard-box">
+
+        <h2>Student Information</h2>
+
+        <p>
+            <strong>Name:</strong>
+            <span id="dashName">Not Registered</span>
+        </p>
+
+        <p>
+            <strong>Student ID:</strong>
+            <span id="dashId">Not Registered</span>
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <span id="dashEmail">Not Registered</span>
+        </p>
+
+        <p>
+            <strong>Department:</strong>
+            <span id="dashDepartment">Not Registered</span>
+        </p>
+
+    </div>
+
+    <div class="dashboard-box">
+
+        <h2>My Registered Courses</h2>
+
+        <p>
+            Total Courses:
+            <span id="totalCourses">0</span>
+        </p>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Course Name</th>
+                    <th>Semester</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="courseTable"></tbody>
+
+        </table>
+
+    </div>
+
+    <button onclick="showPage('courses')">
+        Register Another Course
+    </button>
+
+    <button onclick="logout()">
+        Logout
+    </button>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>
+        Barbaariye Institute of Technology
+        and Training Academy
+    </h3>
+
+    <p>BITTA - Education, Technology and Training.</p>
+
+    <p>Email: info@barbaariyeinstitute.com</p>
+
+    <p>Phone: +252 61 0000000</p>
+
+    <p>
+        © 2026 Barbaariye Institute.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// NAVIGATION
+
+function showPage(pageId) {
+
+    let sections = document.querySelectorAll("section");
+
+    sections.forEach(function(section) {
+        section.classList.remove("active");
+    });
+
+    document.getElementById(pageId).classList.add("active");
+
+    window.scrollTo(0, 0);
+
+}
+
+
+// STUDENT REGISTRATION
+
+let student = null;
+
+document.getElementById("registerForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let studentId = document.getElementById("studentId").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+    let gender = document.getElementById("gender").value;
+    let department = document.getElementById("department").value;
+    let password = document.getElementById("password").value;
+    let confirmPassword = document.getElementById("confirmPassword").value;
+
+    if(password !== confirmPassword) {
+        alert("Passwords do not match!");
+        return;
+    }
+
+    student = {
+        name,
+        studentId,
+        email,
+        phone,
+        gender,
+        department,
+        password
+    };
+
+    localStorage.setItem("student", JSON.stringify(student));
+
+    alert("Registration Successful!");
+
+    this.reset();
+
+    showPage("login");
+
+});
+
+
+// STUDENT LOGIN
+
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let savedStudent = JSON.parse(localStorage.getItem("student"));
+
+    if(!savedStudent) {
+        alert("Please register first!");
+        showPage("register");
+        return;
+    }
+
+    let loginId = document.getElementById("loginId").value;
+    let loginPassword = document.getElementById("loginPassword").value;
+
+    if(
+        (loginId === savedStudent.email ||
+         loginId === savedStudent.studentId) &&
+        loginPassword === savedStudent.password
+    ) {
+
+        student = savedStudent;
+
+        alert("Login Successful!");
+
+        updateDashboard();
+
+        showPage("dashboard");
+
+    } else {
+
+        alert("Invalid Email, Student ID or Password!");
+
+    }
+
+});
+
+
+// SELECT COURSE
+
+function selectCourse(courseName) {
+
+    let savedStudent = JSON.parse(localStorage.getItem("student"));
+
+    if(!savedStudent) {
+        alert("Please register first!");
+        showPage("register");
+        return;
+    }
+
+    document.getElementById("course").value = courseName;
+
+    document.getElementById("enrollName").value = savedStudent.name;
+
+    document.getElementById("enrollId").value = savedStudent.studentId;
+
+    showPage("enrollment");
+
+}
+
+
+// COURSE ENROLLMENT
+
+document.getElementById("enrollmentForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let savedStudent = JSON.parse(localStorage.getItem("student"));
+
+    if(!savedStudent) {
+        alert("Please register first!");
+        showPage("register");
+        return;
+    }
+
+    let name = document.getElementById("enrollName").value;
+
+    let id = document.getElementById("enrollId").value;
+
+    let course = document.getElementById("course").value;
+
+    let semester = document.getElementById("semester").value;
+
+    if(name !== savedStudent.name || id !== savedStudent.studentId) {
+        alert("Student information does not match!");
+        return;
+    }
+
+    let savedCourses =
+        JSON.parse(localStorage.getItem("registeredCourses")) || [];
+
+    let duplicate = savedCourses.some(function(item) {
+        return item.course === course;
+    });
+
+    if(duplicate) {
+        alert("You have already registered for this course!");
+        return;
+    }
+
+    let newCourse = {
+        course: course,
+        semester: semester,
+        status: "Pending"
+    };
+
+    savedCourses.push(newCourse);
+
+    localStorage.setItem(
+        "registeredCourses",
+        JSON.stringify(savedCourses)
+    );
+
+    alert("Course Enrollment Successful!");
+
+    this.reset();
+
+    updateDashboard();
+
+    showPage("dashboard");
+
+});
+
+
+// UPDATE DASHBOARD
+
+function updateDashboard() {
+
+    let savedStudent = JSON.parse(localStorage.getItem("student"));
+
+    let savedCourses =
+        JSON.parse(localStorage.getItem("registeredCourses")) || [];
+
+    if(savedStudent) {
+
+        document.getElementById("dashName").textContent = savedStudent.name;
+
+        document.getElementById("dashId").textContent = savedStudent.studentId;
+
+        document.getElementById("dashEmail").textContent = savedStudent.email;
+
+        document.getElementById("dashDepartment").textContent = savedStudent.department;
+
+    }
+
+    document.getElementById("totalCourses").textContent = savedCourses.length;
+
+    let table = document.getElementById("courseTable");
+
+    table.innerHTML = "";
+
+    savedCourses.forEach(function(item) {
+
+        let row = document.createElement("tr");
+
+        let courseCell = document.createElement("td");
+        courseCell.textContent = item.course;
+
+        let semesterCell = document.createElement("td");
+        semesterCell.textContent = item.semester;
+
+        let statusCell = document.createElement("td");
+        statusCell.textContent = item.status;
+
+        row.appendChild(courseCell);
+        row.appendChild(semesterCell);
+        row.appendChild(statusCell);
+
+        table.appendChild(row);
+
+    });
+
+}
+
+
+// LOGOUT
+
+function logout() {
+
+    alert("You have logged out successfully!");
+
+    showPage("home");
+
+}
+
+
+// LOAD SAVED INFORMATION
+
+window.onload = function() {
+
+    student = JSON.parse(localStorage.getItem("student"));
+
+    updateDashboard();
+
+};
+
+</script>
+
+</body>
+</html>
